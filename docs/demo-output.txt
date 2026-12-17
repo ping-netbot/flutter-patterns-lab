@@ -1,0 +1,17 @@
+
+$ dart run bin/demo.dart builder
+Builder | firstName: Nour, lastName: Adel, age: 22
+Phone omitted: true
+
+$ dart run bin/demo.dart factory
+Factory | Three implementations through one interface
+You chose to print circle.
+You chose to print square.
+You chose to print rectangle.
+
+$ dart run bin/demo.dart singleton
+Singleton | identical(database1, database2): true
+
+$ dart run bin/demo.dart payment
+Demo cash payment: 950 cents
+Demo credit payment: 1210 cents
